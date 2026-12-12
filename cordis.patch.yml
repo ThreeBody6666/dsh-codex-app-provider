@@ -1,0 +1,6 @@
+# Adds one LLM provider route backed by a shared, long-lived `codex app-server`.
+# The plugin owns the provider route, the child process, and the per-session
+# thread mapping; it leaves DSH's model selection and every other bundle alone.
+- insert:
+    - id: codex-app
+      name: dsh-codex-app-provider
