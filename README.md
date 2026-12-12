@@ -12,7 +12,7 @@
 
 ## 1. 安装
 
-插件是 host-only 包（没有 `dsh.client`），装进目标 profile 即可。
+插件是 host 主体 + 一个可选的 client 设置页（`dsh.client`），装进目标 profile 即可。
 
 > **Windows 上请优先用 tarball 安装**。`dsh plugin add <目录>` 会让 pnpm 生成一个
 > 指向 `F:/…` 的 junction，在 `nodeLinker: hoisted` 的 profile 里该 junction 的
