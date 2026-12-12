@@ -57,5 +57,13 @@
     "codex-app-server",
     "llm-provider"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ThreeBody6666/dsh-codex-app-provider.git"
+  },
+  "homepage": "https://github.com/ThreeBody6666/dsh-codex-app-provider#readme",
+  "bugs": {
+    "url": "https://github.com/ThreeBody6666/dsh-codex-app-provider/issues"
+  }
 }
