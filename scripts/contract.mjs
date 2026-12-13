@@ -23,12 +23,12 @@ const DSH_ROOT = process.env.DSH_INSTALL_ROOT
 
 const require = createRequire(`${DSH_ROOT}/package.json`)
 const llmPath = require.resolve('@deepseek-ai/dsh-llm')
-const sessionPath = require.resolve('@deepseek-ai/dsh-session')
+const sessionPath = require.resolve('@deepseek-ai/dsh-session-store')
 
 console.log('dsh-codex-app-provider contract check')
 console.log(`  dsh root    ${DSH_ROOT}`)
 console.log(`  dsh-llm     ${llmPath}`)
-console.log(`  dsh-session ${sessionPath}`)
+console.log(`  dsh-session-store ${sessionPath}`)
 
 let checks = 0
 let failures = 0

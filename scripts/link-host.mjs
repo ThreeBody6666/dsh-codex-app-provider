@@ -1,7 +1,7 @@
 /**
  * Development helper: expose the installed DSH host packages to this checkout.
  *
- * The plugin imports `@deepseek-ai/dsh-session` and `@deepseek-ai/schemastery`
+ * The plugin imports `@deepseek-ai/dsh-session-store` and `@deepseek-ai/schemastery`
  * at runtime. Inside a DSH profile the launcher's runtime resolver supplies
  * them; a bare `node scripts/contract.mjs` from this directory does not, so
  * this script links the host copies into `./node_modules/@deepseek-ai/`.
@@ -28,7 +28,7 @@ if (!existsSync(source)) {
 } else {
   const target = join(process.cwd(), 'node_modules', '@deepseek-ai')
   mkdirSync(target, { recursive: true })
-  const packages = ['schemastery', 'dsh-llm', 'dsh-session', 'cordis', 'dsh-attachment', 'dsh-brand', 'dsh-util-values']
+  const packages = ['schemastery', 'dsh-llm', 'dsh-session', 'dsh-session-store', 'cordis', 'dsh-attachment', 'dsh-brand', 'dsh-util-values']
   for (const name of packages) {
     const from = join(source, name)
     const to = join(target, name)

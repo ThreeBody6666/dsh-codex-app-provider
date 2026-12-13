@@ -1,6 +1,6 @@
 # dsh-codex-app-provider
 
-让 DeepSeek Harness 的主会话**直接和 Codex 对话**的持久 LLM provider。
+让 DeepSeek Harness 的主会话**直接和 Codex 对话**的持久 LLM provider。\n\n> 兼容 DSH **0.3.0-rc.1+**：session record API 已切到 `@deepseek-ai/dsh-session-store`。
 
 - **provider id**：`codex-app`
 - **一个长驻 `codex app-server` 子进程**：懒启动、单例、崩溃后自动重启
@@ -26,7 +26,7 @@ dsh plugin --profile web add github:ThreeBody6666/dsh-codex-app-provider
 # 或先打包再装
 cd F:\AI\dsh-codex-app-provider
 npm pack --pack-destination $env:TEMP
-dsh plugin --profile web add "$env:TEMP\dsh-codex-app-provider-0.1.2.tgz"
+dsh plugin --profile web add "$env:TEMP\dsh-codex-app-provider-0.2.0.tgz"
 ```
 
 装完**重启该 profile**（`dsh.bundle.patch` 变更只在启动时组合）。
@@ -282,7 +282,7 @@ dsh-codex-app-provider/
 
 ---
 
-## 6. 设置页与过程显示（0.1.2）
+## 6. 设置页与过程显示（0.2.0）
 
 插件现在带一个 client bundle，在 **设置 → 插件 → Codex App Server** 增加一个只读标签页：
 
